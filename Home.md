@@ -14,6 +14,11 @@
 ![image](https://github.com/juliispts/ebac-sql/assets/169611775/1e538e29-fda7-483f-b4a0-c40e7f3436e6)
 ![image](https://github.com/juliispts/ebac-sql/assets/169611775/4da0e363-d2d4-4b94-804c-bb8cd9f71d1e)
 ![image](https://github.com/juliispts/ebac-sql/assets/169611775/29cf42e6-7ddf-4348-b1ad-accb4f32cf54)
+![image](https://github.com/juliispts/ebac-sql/assets/169611775/ea58a4cd-fef4-4b6a-a121-b7b9812591c1)
+![image](https://github.com/juliispts/ebac-sql/assets/169611775/def1849b-a32c-4ce2-af70-7a78a73d7ade)
+![image](https://github.com/juliispts/ebac-sql/assets/169611775/9efae1ef-068e-4596-98cf-9243c4e8df70)
+
+
 
 
 
